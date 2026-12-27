@@ -1,0 +1,6 @@
+{
+  "name": "Turbo Cruise",
+  "description": "Endless top-down retro arcade car driving game built for Android touch and desktop play, featuring random curving roads, dynamic traffic, slowdown bumps, and biome shifts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
